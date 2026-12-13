@@ -1,0 +1,13 @@
+# Display Oryx VPN Windows x64 v3.3.3 language breakdown without exposing private source code
+docs/stack/*.js text eol=lf linguist-language=JavaScript linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.css text eol=lf linguist-language=CSS linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.html text eol=lf linguist-language=HTML linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.go text eol=lf linguist-language=Go linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.ts text eol=lf linguist-language=TypeScript linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+docs/stack/*.ps1 text eol=lf linguist-language=PowerShell linguist-documentation=false linguist-generated=false linguist-vendored=false linguist-detectable=true
+
+# Exclude public markdown and SVG presentation assets from language statistics
+*.md linguist-detectable=false
+*.txt linguist-detectable=false
+*.svg linguist-detectable=false
+docs/*.svg linguist-detectable=false
