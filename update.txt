@@ -1,0 +1,3 @@
+version=3.3.3
+url=https://github.com/oryxcloudio/oryx-vpn/releases/latest
+note=نسخه ویندوز ۶۴ بیتی با رابط طلایی-مشکی، تست پینگ واقعی، سوییچ خودکار و پشتیبانی از نسخه نصبی و پرتابل
